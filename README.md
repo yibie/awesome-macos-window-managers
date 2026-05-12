@@ -16,5 +16,7 @@ This is my curated list of awesome macOS window managers.
 	- https://github.com/mogenson/PaperWM.spoon
 - Rift
 	- https://github.com/acsandmann/rift
+- StackWM
+	- https://www.stackwm.org — macOS window manager with workspace memory. Named zones, per-zone stacks, and one-key scene switching for ultrawide setups.
 - Yabai
 	- https://github.com/koekeishiya/yabai
